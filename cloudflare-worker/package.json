@@ -21,7 +21,10 @@
   "author": "",
   "license": "MIT",
   "devDependencies": {
-    "wrangler": "^3.0.0",
+    "wrangler": "^4",
     "node-fetch": "^2.7.0"
+  },
+  "overrides": {
+    "ws": "^8.23.1"
   }
 }
